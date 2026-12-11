@@ -1,0 +1,31 @@
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+  letter-spacing: normal;
+}
+.language-switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  justify-content: center;
+  padding: 0 8px;
+  color: var(--ink);
+  font: 700 12px Inter, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.language-switch a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+@media (max-width: 650px) {
+  .language-name { position: absolute; clip-path: inset(50%); }
+}
+@media (max-width: 380px) {
+  .nav .logo { width: 115px; }
+}
+[lang="en"] .question label { width: 60px; }
